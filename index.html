@@ -1,0 +1,559 @@
+<html>
+<!-- This is my portfolio -->
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+
+<style>
+    .dropdown-submenu {
+        position: relative;
+        }
+
+        .dropdown-submenu .dropdown-menu {
+        top: 0;
+        left: 100%;
+        margin-top: -1px;
+        }
+    .jumbotron-image{
+        background-image: url(static/bg.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: bottom;
+        height: 500px;
+        margin-top: 0px;
+    }
+
+    .card-deck{
+        margin-top: -150px;
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+    
+    .card-header{
+        font-weight: 800;
+    }
+
+    .card-title{
+        font-size: 24px;
+        font-weight: 200;
+        color: rgb(130, 128, 127);
+    }
+    .carousel-control-next,
+    .carousel-control-prev{
+        filter: invert(100%);
+    }
+
+</style>
+
+<body>
+
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
+    integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="./static/styles.css">
+
+    <header id="header" class="fixed-top">
+      <div class="container-fluid d-flex justify-content-between align-items-center">
+  
+        <h1 class="logo me-auto me-lg-0"><a href="index.html">SREE</a></h1>
+        <!-- Uncomment below if you prefer to use an image logo -->
+        <!-- <a href="index.html" class="logo"><img src="assets/img/logo.png" alt="" class="img-fluid"></a>-->
+  
+        <nav id="navbar" class="navbar order-last order-lg-0">
+          <ul>
+            <li><a href="#hero" class="nav-link"><i class="bi bi-house navicon"></i>Home</a></li>
+            <li><a href="#about" class="nav-link"><i class="bi bi-person navicon"></i> About</a></li>
+            <li><a href="#experience" class="nav-link"><i class="bi bi-laptop-fill"></i> Experience</a></li>
+            <li><a href="#My_Works" class="nav-link"><i class="bi bi-images navicon"></i> Works</a></li>
+            <li><a href="#education" class="nav-link"><i class="bi bi-file-earmark-text navicon"></i> Education</a></li>
+            <li><a href="#resume" class="nav-link"><i class="bi bi-hdd-stack navicon"></i> Resume</a></li>
+          </ul>
+          <i class="bi bi-list mobile-nav-toggle"></i>
+        </nav>
+        
+  
+        <div class="header-social-links">
+        </div>
+  
+      </div>
+  
+    </header>
+
+    <section class="section  dark-background hero fade-effect" id="hero">
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <h2>Sreenadh</h2>
+        <p class="lead" style="max-width: 720px;">
+          I help healthcare and financial organizations turn messy data into clear, actionable stories.
+          As a <strong>Senior Business Analyst &amp; Data Professional</strong>, I blend SQL, Python,
+          Power BI/Tableau, and AWS to design dashboards, automate workflows, and support
+          data-driven decisions that improve operations and outcomes.
+        </p>
+      </div>
+    </section>
+
+
+    <section class="section about light-background fade-effect" style="height: 40vh;" id="about">
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="section-title">
+          <h2 class="text-center">ABOUT ME</h2>
+        </div>
+        
+        <div class="text-center">
+          <span>
+            Hi, I am <strong>Sreenadh Pulabala</strong>, a Senior Business Analyst and Data Professional with 5+ years of experience across healthcare, banking, and IT analytics. I specialize in turning complex data into clear, actionable insights using Python, SQL, Power BI, and Tableau, and I work closely with product owners, stakeholders, and engineering teams to deliver scalable, user-centric solutions.<br><br>I enjoy simplifying messy processes, automating data workflows on AWS, and telling the story behind KPIs so leaders can make confident decisions that improve patient outcomes, operational efficiency, and customer experience. 
+          </span>
+        </div>
+        <br>
+      </div>
+    </section>
+
+<!-- SKILLS -->
+ <section class="section light-background fade-effect"> 
+<div class="col-xxl-12 px-0 py-0 bg-body-secondary " id="skills">
+  <div class="container-fluid toolkit">
+    <div class="sideheading1">
+      <h3 class="skill-heading">SKILLSET</h3>
+    </div>
+    
+<div class="rows skillrow">
+  <div class="skill"><i class="fas fa-chart-line"></i>&nbsp;<p>Business Analysis &amp; Requirements</p></div>
+  <div class="skill"><i class="fas fa-sync-alt"></i>&nbsp;<p>Agile / Scrum / User Stories</p></div>
+  <div class="skill"><i class="fas fa-database"></i>&nbsp;<p>SQL &amp; Data Modeling</p></div>
+  <div class="skill"><i class="fab fa-python"></i>&nbsp;<p>Python (Pandas, NumPy, Seaborn)</p></div>
+  <div class="skill"><i class="fas fa-chart-pie"></i>&nbsp;<p>Power BI &amp; Tableau Dashboards</p></div>
+  <div class="skill"><i class="fas fa-project-diagram"></i>&nbsp;<p>ETL &amp; Data Pipelines (AWS Glue, Lambda)</p></div>
+  <div class="skill"><i class="fas fa-cloud"></i>&nbsp;<p>AWS (S3, Redshift)</p></div>
+  <div class="skill"><i class="fas fa-user-shield"></i>&nbsp;<p>Data Governance &amp; Compliance (HIPAA)</p></div>
+  <div class="skill"><i class="fas fa-heartbeat"></i>&nbsp;<p>Healthcare &amp; Claims Analytics</p></div>
+  <div class="skill"><i class="fas fa-university"></i>&nbsp;<p>Banking &amp; Financial Risk Analytics</p></div>
+  <div class="skill"><i class="fas fa-users"></i>&nbsp;<p>Stakeholder Management &amp; UAT</p></div>
+  <div class="skill"><i class="fas fa-lightbulb"></i>&nbsp;<p>KPI Design &amp; Executive Reporting</p></div>
+</div>
+</div>
+</section>
+  
+
+
+    
+    <section class="education-section dark-background section fade-effect" id="experience">
+      <div class="container">
+        <div class="section-title">
+          <h2>Experience</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item right">
+            <div class="timeline-content">
+              <span class="date">Sep 2024 - Present</span>
+              <h3>Blue Cross Blue Shield</h3>
+              <p><strong>Senior Business Analyst</strong></p>
+              <p>
+                Collaborate with product owners and healthcare stakeholders to translate operational needs into
+                well-defined epics, user stories, and acceptance criteria aligned with Agile sprint goals.<br>
+                Design and deploy interactive Tableau and Power BI dashboards to visualize claims, provider, and patient
+                KPIs, improving executive decision-making and stakeholder engagement.<br>
+                Perform complex SQL-based data extraction and validation to ensure accurate mapping between clinical,
+                billing, and provider systems.<br>
+                Leverage Python (Pandas, NumPy, Seaborn) and AWS services (S3, Glue, Lambda) to automate ETL workflows,
+                reducing manual effort and improving data processing efficiency.<br>
+                Champion data governance and HIPAA-compliant practices to strengthen audit readiness and cross-team
+                transparency.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item left">
+            <div class="timeline-content">
+              <span class="date">Sep 2020 - Dec 2022</span>
+              <h3>Capgemini</h3>
+              <p><strong>Senior Business Analyst</strong></p>
+              <p>
+                Partnered with business, technology, and UX teams to model complex banking workflows and translate them
+                into scalable data and reporting solutions.<br>
+                Led end-to-end requirements analysis, backlog prioritization, and user story refinement for digital
+                transformation initiatives in banking and risk analytics.<br>
+                Designed Python- and AWS Glue-based data pipelines to integrate high-volume transactional data and
+                reduce data latency for real-time reporting.<br>
+                Built Power BI and Tableau dashboards for compliance, credit risk, and customer profitability, enabling
+                data-driven financial decisions.<br>
+                Defined acceptance criteria, test scenarios, and validation frameworks to ensure consistent data accuracy
+                and system reliability across releases.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item right">
+            <div class="timeline-content">
+              <span class="date">Jul 2019 - Aug 2020</span>
+              <h3>Dell Technologies</h3>
+              <p><strong>Business Analyst</strong></p>
+              <p>
+                Gathered requirements from internal IT stakeholders to design analytics solutions that improved
+                operational efficiency and infrastructure monitoring.<br>
+                Built SQL-based analytics models to track IT system performance, network uptime, and data center
+                utilization, helping reduce incident response time.<br>
+                Automated recurring ETL tasks using AWS Lambda, Glue, and Python scripts to reduce manual data
+                preparation effort.<br>
+                Developed Tableau and Power BI dashboards to visualize system health, KPIs, and resource utilization
+                trends for leadership.<br>
+                Contributed to data governance and performance-monitoring practices that increased visibility into
+                capacity planning and workload distribution.
+              </p>
+            </div>
+          </div>
+        </div>
+    </section>
+
+
+    <section class="section light-background fade-effec" style="min-height: 100vh;" id="My_Works">
+    <div class="container text-center" style="position: relative;">
+      <div class="section-title">
+        <h2 class="text-center">Projects</h2>
+      </div>
+    </div>
+
+
+<!-- PROJECTS -->
+
+<div class="album py-5 bg-body-tertiary" id="projects">
+  <div class="container">
+    <h1 class="projects-heading py-2">PROJECTS</h1>
+    <h3 class="py-3">Analytics, BI &amp; Business Analysis</h3>
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3 project-boxes">
+
+      <!-- AI Chatbot for Skin Diseases -->
+      <div class="col">
+        <div class="card shadow-sm">
+          <img src="./Images/skin_diseases_dashboard.jpg" alt="AI Chatbot for Skin Diseases" height="180px" style="border-radius: 5px;">
+          <div class="card-body">
+            <p class="card-text">
+              <strong>AI Chatbot for Identifying Skin Diseases</strong><br>
+              <em>Python | TensorFlow / Keras | Pandas | NumPy | Power BI | SQL | AWS (S3, Lambda)</em><br>
+              An intelligent dermatology assistant that analyzes skin lesion images and symptom inputs to classify
+              potential skin conditions. Includes a Power BI dashboard to visualize disease frequency, demographic
+              impact, and model accuracy trends, with AWS-backed storage for secure dataset management.
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="btn-group">
+                <a href="https://github.com/Sreenadh9585/AI-Chatbot-for-Identifying-Skin-Diseases"
+                   target="_blank" rel="noopener noreferrer">
+                  <button type="button" class="btn btn-sm btn-outline-secondary viewproject">View Project</button>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Executive Dashboard for Salary Analysis -->
+      <div class="col">
+        <div class="card shadow-sm">
+          <img src="./Images/salary_analysis_dashboard.jpg" alt="Executive Dashboard for Salary Analysis" height="180px" style="border-radius: 5px;">
+          <div class="card-body">
+            <p class="card-text">
+              <strong>Executive Dashboard for Salary Analysis</strong><br>
+              <em>Power BI | SQL | Python (Pandas, NumPy) | ETL | Data Modeling</em><br>
+              Designed and developed an interactive salary analytics dashboard that combines cleaned HR datasets with
+              role, location, and experience-level filters. Enables leadership to compare pay distribution, analyze
+              trends over time, and benchmark compensation across roles and geographies.
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="btn-group">
+                <a href="https://github.com/Sreenadh9585/Executive-Dashboard-for-Salary-Analysis"
+                   target="_blank" rel="noopener noreferrer">
+                  <button type="button" class="btn btn-sm btn-outline-secondary viewproject">View Project</button>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Car Insurance Prediction -->
+      <div class="col">
+        <div class="card shadow-sm">
+          <img src="./Images/car insurance prediction.png" alt="Car Insurance Prediction" height="180px" style="border-radius: 5px;">
+          <div class="card-body">
+            <p class="card-text">
+              <strong>Car Insurance Prediction</strong><br>
+              <em>Python | NumPy | Pandas | Seaborn | Matplotlib | MySQL</em><br>
+              A machine learning project that predicts the likelihood of car insurance claims using historical
+              customer and policy data, helping insurers optimize pricing strategies and reduce risk while maintaining
+              fairness and transparency for customers.
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="btn-group">
+                <a href="https://github.com/Sreenadh9585/Predicting-Car-Insurance-Claims"
+                   target="_blank" rel="noopener noreferrer">
+                  <button type="button" class="btn btn-sm btn-outline-secondary viewproject">View Project</button>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Super Market Billing System -->
+      <div class="col">
+        <div class="card shadow-sm">
+          <img src="./Images/supermarket billing.png" alt="Super Market Billing System" height="180px" style="border-radius: 5px;">
+          <div class="card-body">
+            <p class="card-text">
+              <strong>Super Market Billing System</strong><br>
+              <em>Java | Swings | HTML | CSS | MySQL</em><br>
+              A desktop-based billing and inventory management solution that streamlines daily operations for retail
+              supermarkets. Automates invoice generation, stock updates, and reporting to reduce manual errors and
+              improve checkout efficiency.
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="btn-group">
+                <a href="https://github.com/Sreenadh9585/Super-Market-Billing-System-main"
+                   target="_blank" rel="noopener noreferrer">
+                  <button type="button" class="btn btn-sm btn-outline-secondary viewproject">View Project</button>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+</section>
+
+
+  <section class="education-section dark-background section fade-effect" id="education">
+    <div class="container">
+      <div class="section-title">
+        <h2>Education</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item left">
+          <div class="timeline-content">
+            <span class="date">Feb, 2023 - Nov, 2024</span>
+            <h3>Saintpeter's University</h3>
+            <p><strong>Masters in  Data Science</strong></p>
+            <p>Relevant Courses:  Introduction to Data Science,Data Analysis and Decision Modeling,Big Data and 
+            Data Management,Python in Data Science,Data Mining,Data visualization,Machine 
+            Learning,Data Law Ethics and Business Intelligence.</p>
+          </div>
+        </div>
+        <div class="timeline-item right">
+          <div class="timeline-content">
+            <span class="date">AUG, 2017 - AUG, 2021</span>
+            <h3>CMR TECHNICAL CAMPUS(CMRTC)</h3>
+            <p><strong>Bachelors in Information Technology</strong></p>
+            <p>Relevant Courses: Engineering Graphics, Fundamentals of Computer Programming, Information Technology, Data Structures Through C++, Computer Organization and Architecture, Operating Systems, Managerial Skills, Artificial Intelligence, Web Development</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+    
+
+  
+<section class="section light-background fade-effect" id="resume">
+  <div class="section-title">
+      <h2>My Resume</h2>
+  </div>
+  <div class="pdf-controls" style="text-align:center; margin-top: 20px;">
+      <a href="Sreenadh_P_Senior_Business_Analyst_Resume.docx"
+         class="download-btn btn btn-primary"
+         target="_blank"
+         rel="noopener noreferrer">
+          Download My Resume
+      </a>
+  </div>
+</section>
+
+  
+           rel="noopener noreferrer">
+            Download PDF
+        </a>
+    </div>
+</section>
+
+    </div>
+</section>
+
+
+
+
+<footer class="dark-background fade-effect">
+  <div class="p-3 text-center text-muted">
+    <strong>Sreenadh Pulabala</strong> &nbsp;|&nbsp;
+    <a href="mailto:spulabala@saintpeters.edu">spulabala@saintpeters.edu</a> &nbsp;|&nbsp;
+    <a href="tel:+15513437328">+1 (551) 343-7328</a> &nbsp;|&nbsp;
+    <a href="https://www.linkedin.com/in/sreenadh-p-7103a61a4/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+  </div>
+</footer>
+
+
+
+    
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"
+        integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo"
+        crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"
+        integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1"
+        crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"
+        integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM"
+        crossorigin="anonymous"></script>
+        <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo"
+        crossorigin="anonymous"></script>
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-pjaaA8dDz/Smfj0PO7RsmLr8z4flBpkDD8n5J/jpRrmzX4+jpV4ZG8z4xMG7AT2x"
+        crossorigin="anonymous"></script>
+      <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.11"></script>
+      <script>
+        var typed = new Typed('.typed', {
+          strings: [ "Software Engineer", "Java Developer", "Full Stack Enthusiast"],
+          typeSpeed: 50,
+          backSpeed: 50,
+          backDelay: 2000,
+          loop: true
+        });
+      </script>
+
+      <script>
+        document.addEventListener('DOMContentLoaded', function() {
+        const sections = document.querySelectorAll('.fade-effect');
+        
+        function checkFade() {
+          sections.forEach(section => {
+            const sectionTop = section.getBoundingClientRect().top;
+            const sectionBottom = section.getBoundingClientRect().bottom;
+            const windowHeight = window.innerHeight;
+            
+            if (sectionTop < windowHeight * 0.75 && sectionBottom > 0) {
+              section.classList.add('fade-in');
+            } else {
+              section.classList.remove('fade-in');
+            }
+          });
+        }
+        
+        window.addEventListener('scroll', checkFade);
+        checkFade(); // Check on initial load
+      });
+      </script>
+
+      <script>
+        document.addEventListener('DOMContentLoaded', function() {
+    const pdfEmbed = document.querySelector('embed');
+    const zoomInBtn = document.getElementById('zoomIn');
+    const zoomOutBtn = document.getElementById('zoomOut');
+    let currentZoom = 100;
+
+    zoomInBtn.addEventListener('click', function() {
+        currentZoom += 25;
+        pdfEmbed.style.width = `${currentZoom}%`;
+    });
+
+    zoomOutBtn.addEventListener('click', function() {
+        if (currentZoom > 100) {
+            currentZoom -= 25;
+            pdfEmbed.style.width = `${currentZoom}%`;
+        }
+    });
+});
+      </script>
+      <script>
+        document.addEventListener('DOMContentLoaded', function() {
+  const mobileNavToggle = document.querySelector('.mobile-nav-toggle');
+  const navbar = document.querySelector('#navbar');
+  
+  mobileNavToggle.addEventListener('click', function() {
+    navbar.classList.toggle('navbar-mobile');
+    this.classList.toggle('bi-list');
+    this.classList.toggle('bi-x');
+  });
+  
+  document.querySelectorAll('.navbar .dropdown > a').forEach(function(dropdownToggle) {
+    dropdownToggle.addEventListener('click', function(e) {
+      if (navbar.classList.contains('navbar-mobile')) {
+        e.preventDefault();
+        this.nextElementSibling.classList.toggle('dropdown-active');
+      }
+    });
+  });
+});
+
+      </script>
+      <script>
+        document.addEventListener('DOMContentLoaded', function() {
+  const navLinks = document.querySelectorAll('.nav-link');
+  const sections = document.querySelectorAll('section');
+  const offset = 100; // Adjust this value as needed
+
+  // Function to handle smooth scrolling
+  navLinks.forEach(link => {
+    link.addEventListener('click', function(e) {
+      e.preventDefault();
+      
+      // Remove active class from all links
+      navLinks.forEach(link => link.classList.remove('active'));
+      
+      // Add active class to the clicked link
+      this.classList.add('active');
+      
+      // Scroll to the corresponding section with offset
+      const sectionId = this.getAttribute('href');
+      const targetSection = document.querySelector(sectionId);
+      const targetPosition = targetSection.getBoundingClientRect().top + window.pageYOffset - offset;
+      
+      window.scrollTo({
+        top: targetPosition,
+        behavior: 'smooth'
+      });
+    });
+  });
+
+  // Function to update active link on scroll
+  function onScroll() {
+    let currentSection = '';
+    
+    sections.forEach(section => {
+      const sectionTop = section.offsetTop - offset;
+      const sectionHeight = section.offsetHeight;
+      
+      if (window.pageYOffset >= sectionTop && window.pageYOffset < sectionTop + sectionHeight) {
+        currentSection = section.getAttribute('id');
+      }
+    });
+    
+    navLinks.forEach(link => {
+      link.classList.remove('active');
+      if (link.getAttribute('href') === `#${currentSection}`) {
+        link.classList.add('active');
+      }
+    });
+  }
+
+  window.addEventListener('scroll', onScroll);
+  onScroll(); // Call onScroll to set the initial active link
+});
+
+
+      </script>
+</body>
+<script>
+    $('.dropdown-submenu > a').on("click", function(e) {
+    var submenu = $(this);
+    $('.dropdown-submenu .dropdown-menu').removeClass('show');
+    submenu.next('.dropdown-menu').addClass('show');
+    e.stopPropagation();
+});
+
+$('.dropdown').on("hidden.bs.dropdown", function() {
+    // hide any open menus when parent closes
+    $('.dropdown-menu.show').removeClass('show');
+});
+</script>
+</html>
